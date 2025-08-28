@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-bg text-text-primary font-sans;
+  }
+}
+
+@layer components {
+  .container {
+    @apply max-w-7xl w-full mx-auto px-6;
+  }
+  
+  .grid-cols-12 {
+    @apply grid grid-cols-12 gap-6;
+  }
+}
